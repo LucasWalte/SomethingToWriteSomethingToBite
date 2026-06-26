@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Something to Write, Something to Bite</title>
+    <meta
+      name="description"
+      content="A cozy storefront for custom lettering art, journals, cups, sourdough, cookies, and handmade gifts."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Something to Write, Something to Bite home">
+        <span class="brand-mark" aria-hidden="true">SW</span>
+        <span>
+          <strong>Something to Write</strong>
+          <small>Something to Bite</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#custom">Custom Orders</a>
+        <a href="#bakes">Fresh Bakes</a>
+        <a href="#about">Our Story</a>
+      </nav>
+
+      <button class="cart-button" type="button" data-cart-open>
+        Basket <span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow">Hand-lettered keepsakes and cottage bakes</p>
+          <h1>A little shop for things worth keeping and things worth sharing.</h1>
+          <p>
+            Custom journals, cups, hand-lettered gifts, sourdough loaves, cookies, and seasonal
+            treats made with a cozy, personal touch.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#shop">Browse the Shop</a>
+            <a class="button soft" href="#custom">Start a Custom Order</a>
+          </div>
+        </div>
+
+        <figure class="hero-photo">
+          <img src="assets/images/luke-and-hannah.jpg" alt="Luke and Hannah smiling together" />
+          <figcaption>Hosted with love by Hannah, with Luke cheering her on.</figcaption>
+        </figure>
+      </section>
+
+      <section class="announcement" aria-label="Shop announcement">
+        <p>Local pickup, market drops, and limited weekly bakes can be added when you are ready.</p>
+      </section>
+
+      <section id="shop" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Lettered Goods</p>
+          <h2>Custom pieces for everyday beauty</h2>
+          <p>
+            These starter products are ready for later Shopify, Stripe, Square, Etsy, or simple
+            request-form integration.
+          </p>
+        </div>
+
+        <div class="product-grid" data-product-grid="lettering"></div>
+      </section>
+
+      <section id="bakes" class="section split-section">
+        <div>
+          <p class="eyebrow">Fresh Bakes</p>
+          <h2>Small-batch breads and cookies</h2>
+          <p>
+            List weekly sourdough, cookie boxes, holiday treats, and pickup windows. The bake shop
+            is built to support preorder forms now and inventory tools later.
+          </p>
+          <a class="text-link" href="#weekly-drop">See this week's drop</a>
+        </div>
+        <div class="product-grid compact" data-product-grid="bakes"></div>
+      </section>
+
+      <section id="custom" class="section custom-section">
+        <div class="section-heading">
+          <p class="eyebrow">Custom Order</p>
+          <h2>Tell Hannah what you want lettered</h2>
+          <p>
+            This form works as a front-end starter today. Later, connect it to Formspree, Google
+            Forms, Airtable, Shopify custom products, or a private order inbox.
+          </p>
+        </div>
+
+        <form class="custom-form" data-custom-form>
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            What are you dreaming up?
+            <select name="type" required>
+              <option value="">Choose an item</option>
+              <option>Custom journal</option>
+              <option>Custom cup</option>
+              <option>Lettered sign</option>
+              <option>Gift bundle</option>
+              <option>Bakery preorder</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>
+            Details
+            <textarea
+              name="details"
+              rows="5"
+              placeholder="Names, favorite colors, phrase, event date, pickup needs..."
+              required
+            ></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Request</button>
+          <p class="form-status" data-form-status role="status"></p>
+        </form>
+      </section>
+
+      <section id="weekly-drop" class="section weekly-drop">
+        <div>
+          <p class="eyebrow">This Week</p>
+          <h2>Saturday porch pickup</h2>
+          <p>
+            Sourdough loaves, brown butter cookie boxes, and a rotating mini gift bundle. Swap this
+            section for live inventory whenever the store platform is chosen.
+          </p>
+        </div>
+        <ul class="drop-list">
+          <li><span>Classic Sourdough</span><strong>8 available</strong></li>
+          <li><span>Chocolate Chip Cookie Box</span><strong>12 available</strong></li>
+          <li><span>Journal + Cookie Gift Set</span><strong>5 available</strong></li>
+        </ul>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="about-card">
+          <p class="eyebrow">Our Story</p>
+          <h2>Handmade for the people around your table.</h2>
+          <p>
+            Something to Write, Something to Bite is a homegrown shop for Hannah's custom lettering
+            art and small-batch baking. It is built for thoughtful gifts, market weekends, porch
+            pickups, and the kind of details that make ordinary days feel cared for.
+          </p>
+        </div>
+        <div class="values">
+          <article>
+            <h3>Personal</h3>
+            <p>Names, verses, dates, inside jokes, and favorite phrases can be made into keepsakes.</p>
+          </article>
+          <article>
+            <h3>Seasonal</h3>
+            <p>Weekly bakes and holiday bundles can change without redesigning the whole site.</p>
+          </article>
+          <article>
+            <h3>Ready to Grow</h3>
+            <p>Buttons, forms, and product data are labeled for later checkout and inventory tools.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
+      <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="cart-header">
+          <h2 id="cart-title">Your Basket</h2>
+          <button class="icon-button" type="button" data-cart-close aria-label="Close cart">x</button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Total</span>
+            <strong data-cart-total>$0</strong>
+          </div>
+          <button class="button primary full" type="button" data-checkout>
+            Checkout Placeholder
+          </button>
+          <p data-checkout-status class="checkout-status"></p>
+        </div>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <p>Something to Write, Something to Bite</p>
+      <p>Custom lettering, cozy gifts, sourdough, and cookies.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
